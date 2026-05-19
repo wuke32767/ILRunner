@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ILRunner.Test/ILRunner.Test.csproj" Id="b6cd9353-c2a2-4d48-92b6-c0043eec0fdf" />
+  <Project Path="ILRunner/ILRunner.csproj" />
+</Solution>
